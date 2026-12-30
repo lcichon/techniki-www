@@ -1,0 +1,10 @@
+[
+  { "nazwa": "Fushimi Inari-taisha",      "miasto": "Kioto",  "kategoria": "świątynia", "ocena": 9 },
+  { "nazwa": "Góra Fuji",                 "miasto": "Hakone", "kategoria": "natura",    "ocena": 10 },
+  { "nazwa": "Senso-ji",                  "miasto": "Tokio",  "kategoria": "świątynia", "ocena": 8 },
+  { "nazwa": "Dotonbori",                 "miasto": "Osaka",  "kategoria": "dzielnica", "ocena": 8 },
+  { "nazwa": "Las bambusowy Arashiyama",  "miasto": "Kioto",  "kategoria": "natura",    "ocena": 9 },
+  { "nazwa": "Shibuya Crossing",          "miasto": "Tokio",  "kategoria": "dzielnica", "ocena": 7 },
+  { "nazwa": "Zamek Himeji",              "miasto": "Himeji", "kategoria": "zabytek",   "ocena": 9 },
+  { "nazwa": "Park Nara",                 "miasto": "Nara",   "kategoria": "natura",    "ocena": 8 }
+]
